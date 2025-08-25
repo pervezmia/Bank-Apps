@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&family=Oleo+Script+Swash+Caps:wght@400;700&family=Permanent+Marker&display=swap');
+
+body{
+    font-family: "Lexend", sans-serif;
+}
+
+@theme{
+    --color-primary: #CAFF33;
+    --color-pcolor: #B3B3B3;
+}
+
+@layer components{
+    .button{
+        color:#1C1C1C; 
+        background-color: #CAFF33; 
+        padding: 12px 24px;
+        border-radius: 40px; 
+        transition: all;
+        cursor: pointer;
+    }
+    .button:hover{
+       background-color: #bbc5a1;
+
+    }
+}
+
+@layer components{
+    .bgstyle{
+        background-color: #1a1a1a;
+        border-radius: 40px;
+        padding: 14px 24px; 
+              
+    }
+    
+}
